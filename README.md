@@ -13,14 +13,6 @@
   <em>The AI built it. You have to explain it.</em>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME/project-journal?style=flat-square&color=111111&label=stars" alt="Stars">
-  <img src="https://img.shields.io/github/v/release/YOUR_GITHUB_USERNAME/project-journal?style=flat-square&color=111111&label=release" alt="Release">
-  <img src="https://img.shields.io/badge/works%20with-any%20SKILL.md%20agent-111111?style=flat-square" alt="Works with any SKILL.md agent">
-  <img src="https://img.shields.io/badge/output-one%20Markdown%20file-111111?style=flat-square" alt="Output: one Markdown file">
-  <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license">
-</p>
-
 ---
 
 An agent skill that keeps a running, interview-ready build journal while an AI agent builds your project.
@@ -161,13 +153,3 @@ He has seen what happens when the story does not match the code.
 ## License
 
 [MIT](LICENSE).
-
-## Star History
-
-<a href="https://www.star-history.com/YOUR_GITHUB_USERNAME/project-journal#history">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=YOUR_GITHUB_USERNAME/project-journal&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=YOUR_GITHUB_USERNAME/project-journal&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=YOUR_GITHUB_USERNAME/project-journal&type=Date" />
- </picture>
-</a>
