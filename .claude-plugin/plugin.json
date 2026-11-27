@@ -1,0 +1,10 @@
+{
+  "name": "project-journal",
+  "version": "1.0.0",
+  "description": "Keeps an interview-ready build journal while an AI agent builds your project: steps, decisions, and the hard problems with root cause and fix.",
+  "author": { "name": "YOUR_NAME" },
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/project-journal",
+  "repository": "https://github.com/YOUR_GITHUB_USERNAME/project-journal",
+  "license": "MIT",
+  "keywords": ["journal", "build-log", "interview-prep", "documentation", "portfolio", "agent-skill"]
+}

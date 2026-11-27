@@ -1,0 +1,12 @@
+{
+  "name": "project-journal-marketplace",
+  "owner": { "name": "YOUR_NAME" },
+  "plugins": [
+    {
+      "name": "project-journal",
+      "source": "./",
+      "description": "Interview-ready build journal: records the steps an AI agent takes and the hard problems it solves.",
+      "version": "1.0.0"
+    }
+  ]
+}
